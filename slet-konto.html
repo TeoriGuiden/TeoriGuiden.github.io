@@ -22,74 +22,38 @@
   <main class="page">
     <div class="container">
       <article class="content-card">
+
         <p class="eyebrow">Konto og data</p>
         <h1>Slet din TeoriGuiden-konto</h1>
-        <p>
-          Du kan starte permanent sletning af din konto direkte i TeoriGuiden-appen.
-        </p>
-
-        <h2>Sådan gør du</h2>
+        <p>Du kan slette din konto i appen eller anmode TeoriGuiden ApS om sletning via e-mail, også hvis du ikke længere har appen.</p>
+        <h2>Sletning i appen</h2>
         <ol>
-          <li>Åbn TeoriGuiden og log ind.</li>
-          <li>Gå til <strong>Profil</strong>.</li>
-          <li>
-            Vælg <strong><span class="placeholder">[UDFYLD MENUPUNKT, FX INDSTILLINGER]</span></strong>.
-          </li>
-          <li>Vælg <strong>Slet konto</strong>.</li>
-          <li>Læs konsekvenserne og bekræft sletningen.</li>
+          <li>Åbn TeoriGuiden, og log ind på den konto, du vil slette.</li>
+          <li>På iPhone/iPad: vælg <strong>Profil → Konto → Slet konto</strong>. På Android: vælg <strong>Profil → Slet konto</strong>.</li>
+          <li>Læs bekræftelsen, og bekræft sletningen. Du kan blive bedt om at logge ind igen.</li>
         </ol>
-
-        <div class="notice">
-          Hvis denne funktion ikke allerede findes i appen, skal den implementeres
-          før indsendelse til App Review. En supportmail alene er normalt ikke nok.
-        </div>
-
-        <h2>Hvad bliver slettet?</h2>
-        <p>
-          Ved sletning fjerner vi din TeoriGuiden-konto og de personoplysninger, der
-          er knyttet til kontoen, medmindre vi er retligt forpligtede til at opbevare
-          bestemte oplysninger i en længere periode.
-        </p>
+        <p>Hvis appen viser en fejl, er sletningen ikke nødvendigvis gennemført. Prøv igen eller kontakt os nedenfor.</p>
+        <h2>Anmod om sletning uden appen</h2>
+        <p>Skriv til <a href="mailto:teoriguiden@gmail.com?subject=Sletning%20af%20TeoriGuiden-konto">teoriguiden@gmail.com med emnet “Sletning af TeoriGuiden-konto”</a>. Oplys kontoens e-mailadresse og loginmetode (Apple eller Google), og skriv, at du ønsker kontoen og tilknyttede data slettet. Ved Apple-login med skjult e-mail kan kontoen bruge Apples videresendelsesadresse.</p>
+        <p>Vi kan bede dig bekræfte din identitet, så andre ikke kan få din konto slettet. Send aldrig adgangskoder, betalingskortoplysninger eller CPR-nummer. Du kan også skrive, hvis du kun ønsker bestemte personoplysninger slettet.</p>
+        <h2>Hvad fjernes?</h2>
         <ul>
-          <li>Login- og kontoidentifikatorer.</li>
-          <li>
-            Cloudbaseret fremgang og indstillinger,
-            <span class="placeholder">[HVIS DISSE GEMMES I SKYEN]</span>.
-          </li>
-          <li>Feedback eller brugerdata, der entydigt er knyttet til kontoen, hvor sletning er mulig og påkrævet.</li>
+          <li>Din TeoriGuiden-loginprofil hos Firebase Authentication.</li>
+          <li>Dit brugerdokument samt kontotilknyttede fremskridt og adgangsoplysninger i Firestore.</li>
         </ul>
-
-        <h2>Hvad bliver ikke automatisk opsagt?</h2>
-        <p>
-          Sletning af din TeoriGuiden-konto opsiger ikke nødvendigvis et aktivt
-          App Store-abonnement. Administrér abonnementet separat via
-          <strong>Indstillinger → dit navn → Abonnementer</strong>.
-        </p>
-
-        <h2>Hvor lang tid tager det?</h2>
-        <p>
-          Sletningen gennemføres
-          <span class="placeholder">[UDFYLD: STRAKS ELLER INDEN FOR X DAGE]</span>.
-          Oplysninger kan fortsat eksistere midlertidigt i sikkerhedskopier i op til
-          <span class="placeholder">[UDFYLD ANTAL DAGE]</span>.
-        </p>
-
-        <h2>Kan du ikke få adgang til appen?</h2>
-        <p>
-          Kontakt <a href="mailto:kontakt@teoriguiden.dk">kontakt@teoriguiden.dk</a>
-          for hjælp. Vi kan bede dig bekræfte din identitet, før vi behandler en
-          anmodning.
-        </p>
-
-        <p>
-          Se også vores <a href="privatlivspolitik.html">privatlivspolitik</a>.
-        </p>
+        <p>Du mister adgangen til kontoens gemte fremskridt. Sletning af appen alene sletter ikke kontoen eller data i skyen. Apple-/Google-kontoen og butikstjenesternes egen købshistorik slettes ikke ved sletning af TeoriGuiden-kontoen.</p>
+        <h2>Feedback, opbevaring og køb</h2>
+        <p>Feedback gemmes separat uden automatisk tilknytning til dit konto-id. Hvis du har skrevet personoplysninger i en besked og vil have dem slettet, skal du hjælpe os med at finde beskeden, eksempelvis ved at angive tidspunkt og indhold. Supportmails håndteres ligeledes separat.</p>
+        <p>Oplysninger, som er nødvendige for en konkret retlig forpligtelse eller tvist, kan opbevares længere. Leverandørernes tekniske logdata og sikkerhedskopier følger deres sletteforløb. Firebase oplyser eksempelvis op til 180 dage for fjernelse af autentifikationsdata efter iværksat sletning. Læs de forskellige opbevaringsperioder i <a href="privatlivspolitik.html">privatlivspolitikken</a>.</p>
+        <p>Kontosletning tilbagebetaler ikke automatisk køb. De nuværende iOS-adgangsperioder fornyes ikke automatisk. Spørgsmål om tilbagebetaling af App Store-køb kan rettes til <a href="https://reportaproblem.apple.com/">Apple</a>.</p>
+        <h2>Hvornår får du svar?</h2>
+        <p>Appen forsøger at gennemføre sletningen, når du bekræfter den. Ved en henvendelse svarer vi uden unødig forsinkelse og som udgangspunkt senest en måned efter modtagelsen. Hvis en kompliceret anmodning kræver en lovlig forlængelse, informerer vi dig og begrunder det inden for den første måned.</p>
       </article>
     </div>
   </main>
   <footer class="site-footer">
   <div class="container footer-inner">
-    <span>© 2026 TeoriGuiden ApS</span>
+    <span>© 2026 TeoriGuiden ApS · CVR 45649016</span>
     <div class="footer-links">
       <a href="support.html">Support</a>
       <a href="privatlivspolitik.html">Privatlivspolitik</a>
