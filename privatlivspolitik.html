@@ -16,7 +16,7 @@
     <div class="container">
       <article class="content-card">
 
-        <p class="eyebrow">Senest opdateret: 5. september 2026</p>
+        <p class="eyebrow">Senest opdateret: 6. december 2026</p>
         <h1>Privatlivspolitik</h1>
         <p>Her beskriver vi, hvordan TeoriGuiden ApS behandler personoplysninger i TeoriGuiden til iPhone/iPad og Android, på teoriguiden.dk og ved kontakt med os. Funktionerne kan variere mellem platformene.</p>
 
@@ -37,6 +37,15 @@
         <p>Appen gemmer blandt andet prøveresultater, igangværende prøver, svar, markeringer og indstillinger lokalt på enheden, afhængigt af platform og funktion. Når du er logget ind, gemmes dine bedste scorer for teori-, emne- og skilteprøver og tidspunktet for opdatering i Cloud Firestore, knyttet til dit bruger-id, så fremskridt kan synkroniseres.</p>
         <p>Grundlaget for kontotilknyttet lagring og synkronisering er GDPR artikel 6, stk. 1, litra b. Lokale appdata bruges til at huske dine valg og lade dig fortsætte øvelser.</p>
 
+        <h3 id="statistik" style="scroll-margin-top: 9rem">Samlet statistik om prøverne</h3>
+        <p>Dette afsnit gælder først for din konto, når du har fået besked om statistikken i appen. Derefter indgår dine bedste synkroniserede resultater automatisk, også dem du allerede har gemt, medmindre du <a href="#fravalg">fravælger statistik</a>. Du skal ikke bekræfte noget.</p>
+        <p>Vi ser på, hvilke prøvetyper eleverne bruger, og hvor mange forskellige teoriprøver de består. Det hjælper os med at vælge, hvilke dele af undervisningsmaterialet vi skal forbedre først.</p>
+        <p>Vi beregner statistikken på Googles Firebase-servere. Her er resultaterne knyttet til dit bruger-id, så vi kan tage højde for dit fravalg. I statistikoversigten ser vores administratorer kun tal og procenter for grupper. Vi runder alle tal af og skjuler små grupper. Vi registrerer ingen ekstra tryk eller besøg i appen og bruger ikke Firebase Analytics til dette. Vi bruger ikke statistikken til reklamer eller til at vurdere dig som person.</p>
+        <p>Grundlaget er vores legitime interesse i at forbedre øvelsesmaterialet, jf. GDPR artikel 6, stk. 1, litra f. Vi bruger kun resultaterne, når det er nødvendigt for formålet, og dine interesser og rettigheder ikke vejer tungere.</p>
+
+        <h3 id="fravalg" style="scroll-margin-top: 9rem">Din ret til at gøre indsigelse mod statistik</h3>
+        <p><strong>Du kan når som helst fravælge statistikken uden at give en grund.</strong> Skriv til <a href="mailto:teoriguiden@gmail.com?subject=Fravalg%20af%20statistik">teoriguiden@gmail.com</a> og oplys, hvilken e-mailadresse du bruger til din konto. Vi registrerer dit fravalg på kontoen og udelader derefter dine resultater fra alle fremtidige beregninger. Den seneste samlede oversigt ændres først ved næste beregning. Du kan fortsat bruge appen og synkronisere dine fremskridt som før.</p>
+
         <h3>Køb og adgang til indhold</h3>
         <p>På iPhone/iPad gennemføres køb via Apples App Store. Appen behandler produkt- og transaktionsidentifikatorer, købstidspunkter, eventuel tilbagekaldelse og adgangens varighed. Oplysninger om din adgang gemmes også i Firebase under din konto. Vi modtager ikke dine fulde betalingskortoplysninger. De nuværende iOS-adgangsperioder fornyes ikke automatisk.</p>
         <p>Android-versionen kan læse eksisterende adgang; et købsflow via Google Play er endnu ikke tilgængeligt. Behandling for at levere og gendanne købt adgang sker efter GDPR artikel 6, stk. 1, litra b. Hvis oplysninger indgår i lovpligtigt regnskabsmateriale, behandles de efter artikel 6, stk. 1, litra c.</p>
@@ -55,7 +64,7 @@
 
         <h2>3. Hvem modtager oplysninger?</h2>
         <ul>
-          <li><strong>Google/Firebase:</strong> login, kontodata, fremskridt, adgangsoplysninger, feedback, indholdslevering og iOS-fejlrapportering. Google behandler Firebase-kundedata på vores vegne efter tjenesternes databehandlingsvilkår. Se <a href="https://firebase.google.com/support/privacy">Firebase om privatliv og sikkerhed</a>.</li>
+          <li><strong>Google/Firebase:</strong> login, kontodata, fremskridt, adgangsoplysninger, feedback, indholdslevering og iOS-fejlrapportering. Vi bruger også Firebase til at beregne <a href="#statistik">samlet statistik</a>. Google behandler Firebase-kundedata på vores vegne efter tjenesternes databehandlingsvilkår. Se <a href="https://firebase.google.com/support/privacy">Firebase om privatliv og sikkerhed</a>.</li>
           <li><strong>Apple og Google som loginudbydere:</strong> autentifikation via din valgte konto. Apple håndterer desuden App Store-køb. Udbyderne er også selvstændigt ansvarlige for behandling i deres egne konto- og butikstjenester. Se <a href="https://www.apple.com/legal/privacy/">Apples privatlivspolitik</a> og <a href="https://policies.google.com/privacy">Googles privatlivspolitik</a>.</li>
           <li><strong>GitHub:</strong> hosting af hjemmesiden og tekniske besøgsdata. Se <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubs privatlivspolitik</a>.</li>
           <li><strong>E-mailleverandører:</strong> transport og opbevaring af supportmails.</li>
@@ -68,6 +77,7 @@
         <h2>5. Hvor længe gemmes oplysningerne?</h2>
         <ul>
           <li><strong>Konto, fremskridt og adgang:</strong> gemmes, mens kontoen består, for at du kan bruge din konto og vende tilbage til dine fremskridt. Ved kontosletning fjernes kontoen og de tilknyttede fremskridts- og adgangsdokumenter fra appens aktive systemer. Se afsnittet om sletning nedenfor.</li>
+          <li>Vi gemmer kun den seneste <a href="#statistik">samlede statistik</a> og erstatter den hver måned. Vi gemmer ingen særskilt historik over dine resultater til statistik. Så længe du har en konto, gemmer vi på din profil, hvilken version af informationen om statistik du har fået vist, og om du har fravalgt statistikken.</li>
           <li><strong>Lokale data:</strong> gemmes på enheden, indtil de nulstilles eller fjernes. Afinstallation sletter ikke din cloudkonto. Enhedens egne sikkerhedskopier styres af dine Apple-/Google-indstillinger.</li>
           <li><strong>Feedback og support:</strong> opbevares, mens henvendelsen eller fejlrettelsen behandles, og derefter kun så længe indholdet er nødvendigt for opfølgning eller dokumentation af en konkret sag. Personoplysninger skal slettes eller anonymiseres, når dette behov ophører. Feedback uden automatisk konto-id bliver ikke automatisk fundet ved kontosletning; kontakt os med oplysninger, der kan identificere beskeden.</li>
           <li><strong>Firebase Authentication:</strong> Google oplyser, at loggede IP-adresser gemmes i nogle uger, og at øvrige autentifikationsdata efter iværksat sletning fjernes fra aktive systemer og sikkerhedskopier inden for 180 dage.</li>
